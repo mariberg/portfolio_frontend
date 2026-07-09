@@ -93,7 +93,7 @@
 
 .writing-card-title {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--text);
   margin-bottom: 0.35rem;
@@ -132,4 +132,22 @@
 
 .writing-blog-link:hover {
   opacity: 0.75;
+}
+
+.writing-card-spotlight {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--pink-light);
+  text-decoration: none;
+  border: 1px solid var(--pink-light);
+  border-radius: 4px;
+  padding: 0.15rem 0.5rem;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+}
+
+.writing-card-spotlight:hover {
+  opacity: 1;
 }

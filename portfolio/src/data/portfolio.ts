@@ -167,7 +167,7 @@ export const projects: Project[] = [
     number: '02',
     title: 'Tilawa — Quran Study Companion',
     description:
-      'Full-stack AI app generating personalised study summaries and vocabulary flashcards before recitation sessions, adapting to Arabic proficiency and reading history. Connected to 3rd party API to enable sharing user data as part of a larger ecosystem.',
+      'Full-stack AI app generating personalised study summaries and vocabulary flashcards before recitation sessions, adapting to Arabic proficiency and reading history.',
     tags: [
       { label: 'Bedrock', variant: 'green' },
       { label: 'AWS Serverless', variant: 'green' },

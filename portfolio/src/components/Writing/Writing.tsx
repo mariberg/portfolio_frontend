@@ -6,6 +6,8 @@ interface WritingPost {
   title: string
   description: string
   url: string
+  spotlightUrl?: string
+  spotlightLabel?: string
 }
 
 const posts: WritingPost[] = [
@@ -24,6 +26,8 @@ const posts: WritingPost[] = [
     description:
       'How a decade working with ERP systems in operations gave me the mental models for cloud architecture — before I knew what to call them.',
     url: 'https://blog.marikabergman.com/i-learned-systems-thinking-without-knowing-it',
+    spotlightUrl: 'https://builder.aws.com/content/3GE8n5vnOllNTlpq27Dg5OwYV73/aws-community-builders-spotlight-june-29th-edition',
+    spotlightLabel: '🏆  Featured in AWS Community Builders Spotlight ↗',
   },
   {
     tag: 'Kiro · Spec Driven Development',
@@ -58,6 +62,17 @@ function Writing() {
                 {post.tag}
               </div>
               <div className="writing-card-title">{post.title}</div>
+              {post.spotlightUrl && (
+                <a
+                  href={post.spotlightUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="writing-card-spotlight"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  {post.spotlightLabel}
+                </a>
+              )}
               <p className="writing-card-desc">{post.description}</p>
             </div>
             <span className="writing-card-arrow">↗</span>
