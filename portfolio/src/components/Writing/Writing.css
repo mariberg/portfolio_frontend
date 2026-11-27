@@ -151,3 +151,28 @@
 .writing-card-spotlight:hover {
   opacity: 1;
 }
+
+.writing-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.45rem;
+}
+
+.writing-card-links .writing-card-spotlight {
+  margin-bottom: 0;
+}
+
+.writing-card-builder {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--green);
+  text-decoration: none;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+}
+
+.writing-card-builder:hover {
+  opacity: 1;
+}

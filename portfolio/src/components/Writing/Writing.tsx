@@ -8,9 +8,23 @@ interface WritingPost {
   url: string
   spotlightUrl?: string
   spotlightLabel?: string
+  builderUrl?: string
+  builderLabel?: string
 }
 
 const posts: WritingPost[] = [
+  {
+    tag: 'Technical · AI · AWS',
+    tagVariant: 'green',
+    title: 'The Agent is Just Another Client: Safe Database Writes with Strands Agents on AWS',
+    description:
+      'How a chat agent can safely write to DynamoDB through the same validated service functions as a REST API.',
+    url: 'https://blog.marikabergman.com/the-agent-is-just-another-client-safe-database-writes-with-strands-agents-on-aws',
+    spotlightUrl: 'https://builder.aws.com/content/3Mc0aUdLmACiQSYCYfRCBaxkm4Y/aws-community-builders-speed-run-2-winners',
+    spotlightLabel: '🏆  Speed Run 2 · Tier 3 Winner ↗',
+    builderLabel: 'Read on AWS Builder Center ↗',
+    builderUrl: 'https://builder.aws.com/content/3MQv0FiPAYLc2ubiFwlnQ2xmTqT/the-agent-is-just-another-client-safe-database-writes-with-strands-agents-on-aws',
+  },
   {
     tag: 'Technical · AI · AWS',
     tagVariant: 'green',
@@ -28,14 +42,6 @@ const posts: WritingPost[] = [
     url: 'https://blog.marikabergman.com/i-learned-systems-thinking-without-knowing-it',
     spotlightUrl: 'https://builder.aws.com/content/3GE8n5vnOllNTlpq27Dg5OwYV73/aws-community-builders-spotlight-june-29th-edition',
     spotlightLabel: '🏆  Featured in AWS Community Builders Spotlight ↗',
-  },
-  {
-    tag: 'Kiro · Spec Driven Development',
-    tagVariant: 'green',
-    title: 'Spec-Driven Development: Coordinating Code with Kiro AI IDE',
-    description:
-      'Why I prefer spec-driven development over vibe coding — and how Kiro makes that workflow practical.',
-    url: 'https://blog.marikabergman.com/spec-driven-development-coordinating-code-with-kiro-ai-ide',
   },
 ]
 
@@ -62,16 +68,31 @@ function Writing() {
                 {post.tag}
               </div>
               <div className="writing-card-title">{post.title}</div>
-              {post.spotlightUrl && (
-                <a
-                  href={post.spotlightUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="writing-card-spotlight"
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  {post.spotlightLabel}
-                </a>
+              {(post.spotlightUrl || post.builderUrl) && (
+                <div className="writing-card-links">
+                  {post.spotlightUrl && (
+                    <a
+                      href={post.spotlightUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="writing-card-spotlight"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      {post.spotlightLabel}
+                    </a>
+                  )}
+                  {post.builderUrl && (
+                    <a
+                      href={post.builderUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="writing-card-builder"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      {post.builderLabel}
+                    </a>
+                  )}
+                </div>
               )}
               <p className="writing-card-desc">{post.description}</p>
             </div>
