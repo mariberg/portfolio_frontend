@@ -21,7 +21,7 @@ const posts: WritingPost[] = [
       'How a chat agent can safely write to DynamoDB through the same validated service functions as a REST API.',
     url: 'https://blog.marikabergman.com/the-agent-is-just-another-client-safe-database-writes-with-strands-agents-on-aws',
     spotlightUrl: 'https://builder.aws.com/content/3Mc0aUdLmACiQSYCYfRCBaxkm4Y/aws-community-builders-speed-run-2-winners',
-    spotlightLabel: '🏆  Speed Run 2 · Tier 3 Winner ↗',
+    spotlightLabel: '🏆  AWS Community Builders Speed Run 2 · Tier 3 Winner ↗',
     builderLabel: 'Read on AWS Builder Center ↗',
     builderUrl: 'https://builder.aws.com/content/3MQv0FiPAYLc2ubiFwlnQ2xmTqT/the-agent-is-just-another-client-safe-database-writes-with-strands-agents-on-aws',
   },
